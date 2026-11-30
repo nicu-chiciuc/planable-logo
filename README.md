@@ -43,8 +43,8 @@ or merging the pull request removes that preview Worker.
 
 Alchemy serves the files in `build/` with no fallback for missing paths.
 
-The stack uses the `nicu` Convex team for deployment state. GitHub Actions needs
-`CONVEX_ACCESS_TOKEN`, `CLOUDFLARE_API_TOKEN`, and `CLOUDFLARE_ACCOUNT_ID`.
+The stack keeps deployment state in the Cloudflare account's state store. GitHub
+Actions needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 The production Worker is retained if its stack is removed. Cloudflare Workers
 Builds is disabled after the existing Worker is adopted.
 
